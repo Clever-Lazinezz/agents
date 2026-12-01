@@ -1,0 +1,87 @@
+# PRIVACY MODEL: ignore everything, then allow only the shared project files by exact name.
+#
+# resources/, master/, applications/ and INDEX.md hold personal information. They are never
+# allowed back in, so everything inside them is ignored, whatever it is called.
+# Files saved in the wrong place are ignored too, unless they use a name listed below.
+#
+# To share a new project file, add its exact name here, and again with a trailing slash in the
+# last section. Never add a wildcard or a private
+# folder, never add another .gitignore, and never use "git add -f".
+
+/*
+
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/INTERVIEW.md
+!/LICENSE
+!/setup.ps1
+!/setup.sh
+
+!/templates/
+/templates/*
+!/templates/INDEX.md
+!/templates/application.md
+!/templates/cover_letter.md
+!/templates/export_filter.lua
+!/templates/job_posting.md
+!/templates/master_resume.md
+!/templates/reference.docx
+!/templates/resource_job.md
+!/templates/resource_project.md
+!/templates/resume.md
+!/templates/voice_interview_prompt.md
+
+!/templates/readmes/
+/templates/readmes/*
+!/templates/readmes/applications.md
+!/templates/readmes/master.md
+!/templates/readmes/resources.md
+
+!/templates/resources/
+/templates/resources/*
+!/templates/resources/additional.md
+!/templates/resources/certifications.md
+!/templates/resources/education.md
+!/templates/resources/interview_progress.md
+!/templates/resources/linkedin.md
+!/templates/resources/preferences.md
+!/templates/resources/profile.md
+!/templates/resources/referees.md
+!/templates/resources/skills.md
+
+# A folder with the same name as a shared file stays private.
+/.gitignore/
+/.gitattributes/
+/README.md/
+/AGENTS.md/
+/CLAUDE.md/
+/INTERVIEW.md/
+/LICENSE/
+/setup.ps1/
+/setup.sh/
+/templates/INDEX.md/
+/templates/application.md/
+/templates/cover_letter.md/
+/templates/export_filter.lua/
+/templates/job_posting.md/
+/templates/master_resume.md/
+/templates/reference.docx/
+/templates/resource_job.md/
+/templates/resource_project.md/
+/templates/resume.md/
+/templates/voice_interview_prompt.md/
+/templates/readmes/applications.md/
+/templates/readmes/master.md/
+/templates/readmes/resources.md/
+/templates/resources/additional.md/
+/templates/resources/certifications.md/
+/templates/resources/education.md/
+/templates/resources/interview_progress.md/
+/templates/resources/linkedin.md/
+/templates/resources/preferences.md/
+/templates/resources/profile.md/
+/templates/resources/referees.md/
+/templates/resources/skills.md/
